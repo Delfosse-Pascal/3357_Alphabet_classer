@@ -1,0 +1,18 @@
+{
+  "_comment": "Source de verite du menu principal (§4bis). Genere par pre-flight. Verifie HTTP 200 le 2026-06-04 contre filedn.eu/index_links.js (613 entrees). Le generateur lit ce fichier; ne pas editer a la main.",
+  "base": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/",
+  "verified_date": "2026-06-04",
+  "entries": [
+    { "label": "Accueil",          "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html",                          "status": 200, "source": "racine (index_links.js)",                 "active": true },
+    { "label": "Menu Rapide",       "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/proget/index.html",                   "status": 200, "source": "match index_links.js (proget) — supplante le fallback du prompt" },
+    { "label": "Aleatoire",         "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/sitealeatoire/index.html",            "status": 200, "source": "match index_links.js (sitealeatoire)" },
+    { "label": "Mes Bannieres",     "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Bannieres_De_Pascal/index.html", "status": 200, "source": "match index_links.js (hub De_Pascal)" },
+    { "label": "Musique Pascal",    "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/La_Musique_Libre/index.html",         "status": 200, "source": "match index_links.js (La_Musique_Libre)" },
+    { "label": "Menu Sociaux",      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/menusociaux/index.html",              "status": 200, "source": "match index_links.js (menusociaux)" },
+    { "label": "Mon Arts",          "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Toiles_De_Pascal/index.html",     "status": 200, "source": "match index_links.js (hub De_Pascal)" },
+    { "label": "Video en ligne",    "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Video_En_Ligne/index.html",           "status": 200, "source": "match index_links.js (Video_En_Ligne)" },
+    { "label": "Clips Video",       "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/clipenligne/index.html",              "status": 200, "source": "match index_links.js (clipenligne)" },
+    { "label": "Folie De Pascal",   "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Index_De_Folie_De_Pascal/index.html", "status": 200, "source": "match index_links.js (Index_De_Folie)" },
+    { "label": "Illution Optique",  "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/300_illusions_Optiques/index.html",   "status": 200, "source": "match index_links.js (300_illusions_Optiques)" }
+  ]
+}
